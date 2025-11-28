@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/laptop.css" />
+    <link rel="stylesheet" href="./css/mobile.css" />
+    <link rel="stylesheet" href="./css/font.css" />
+    <link rel="stylesheet" href="./css/tablet.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <title>Assignment 03</title>
+  </head>
+  <body>
+    <section id="banner">
+      <div class="container-fluid">
+        <div class="banner-text text-center text-white">
+          <h1>Trần Hoàng Phúc</h1>
+          <span>Full Stack Developer</span>
+        </div>
+      </div>
+    </section>
+    <section id="navbar" class="border-bottom">
+      <nav
+        class="container d-flex flex-column flex-md-row justify-content-center align-items-center"
+      >
+        <a class="text-decoration-none text-black" href="about"
+          >Thông tin <i class="icon-user text-primary"></i
+        ></a>
+        <a class="text-decoration-none text-black" href="job"
+          >Lý lịch <i class="icon-doc-text-inv text-primary"></i
+        ></a>
+        <div class="name position-relative d-none d-lg-block">
+          <div class="avatar position-absolute">
+            <img
+              class="rounded-circle"
+              src="./images/default-avatar.webp"
+              alt="Avatar image"
+            />
+          </div>
+        </div>
+        <a class="text-decoration-none text-black" href="certificate"
+          >Chứng chỉ <i class="icon-mail-alt text-primary"></i
+        ></a>
+        <a class="text-decoration-none text-black" href="project"
+          >Dự án <i class="icon-star-1 text-primary"></i
+        ></a>
+      </nav>
+    </section>
+    <section id="about" class="bg-grey">
+      <div class="container mb-5">
+        <div class="row row-cols-1 row-cols-sm-2 pt-md-5 py-3">
+          <div id="target" class="col">
+            <h2 class="section-title pt-3 pb-4">Mục tiêu nghề nghiệp</h2>
+            <p>
+              Là một sinh viên đã hoàn thành chương trình chứng chỉ Doanh Nghiệp
+              của FUNiX. Em mong muốn mình sẽ được làm việc với vị trí
+              <b>Fullstack Developer</b>, có thể vận dụng những kiến thức đã
+              được trau dồi và không ngừng học hỏi để phát triển bản thân, cũng
+              như hoàn thành tốt nhất công việc được giao.
+            </p>
+          </div>
+          <div id="personal-info" class="col">
+            <h2 class="section-title pt-3 pb-4">Thông tin cá nhân</h2>
+            <div class="info-group position-relative">
+              <ul class="info list-unstyled p-0">
+                <li><span class="fw-bold">Giới tính</span> : Nam</li>
+                <li><span class="fw-bold">Ngày sinh</span> : 25/12/2002</li>
+                <li>
+                  <span class="fw-bold">Điện thoại</span> : (+84) 886131081
+                </li>
+                <li>
+                  <span class="fw-bold">Email</span> :
+                  phucthFX74370@funix.edu.vn
+                </li>
+                <li>
+                  <span class="fw-bold">Địa chỉ</span> : Hà Nội - Việt Nam
+                </li>
+                <li>
+                  <span class="fw-bold">Website</span> :
+                  https://courses.funix.edu.vn
+                </li>
+              </ul>
+              <div class="info-icons text-primary">
+                <i class="icon-twitter"></i>
+                <i class="icon-facebook"></i>
+                <i class="icon-gplus"></i>
+                <i class="icon-linkedin"></i>
+              </div>
+            </div>
+
+            <div class="submit-email">
+              <input type="email" id="email" class="w-100 form-control" />
+              <p id="error-email"></p>
+              <button
+                onclick="handleSumit()"
+                type="button"
+                class="btn btn-primary"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="job">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 pt-5">
+          <div
+            id="col-content-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>
+                  Kinh nghiệm <i class="ic-toolbox float-end pe-4 fs-1"></i>
+                </h2>
+              </div>
+              <div class="skill">
+                <ul class="ms-3">
+                  <li><b>Công ty Y</b></li>
+                </ul>
+                <div class="ms-4">
+                  <p>
+                    <i
+                      >05/2022 -
+                      <spam class="bg-primary text-white rounded-pill"
+                        >Hiện tại</spam
+                      ></i
+                    >
+                  </p>
+                  <p>
+                    - Xây dựng, phát triển Website dựa trên thiết kế và yêu cầu
+                    đã có.
+                  </p>
+                  <p>
+                    - Phân tích và thiết kế Database, sử dụng các hệ quản trị
+                    CSDL(MySQL, SQLSever, NoSQL,...) và viết được các truy vấn.
+                  </p>
+                  <p>
+                    - Sử dụng ngôn ngữ server-side (Python, java,...) để xây
+                    dựng các Web Service
+                  </p>
+                </div>
+
+                <ul class="ms-3 pt-3">
+                  <li><b>Công ty X</b></li>
+                </ul>
+                <div class="ms-4">
+                  <p>06/2021 - 04/2022</p>
+                  <p>- Thiết kế Website dựa trên yêu cầu khách hàng.</p>
+                  <p>- Sử dụng các công cụ:Figma, Canva, PTS</p>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--End col kinh nghiệm-->
+
+          <div
+            id="col-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>Học Vấn<i class="ic-pencil float-end pe-4 fs-1"></i></h2>
+              </div>
+              <div class="skill">
+                <ul class="ms-3">
+                  <li><b>FUNIX</b></li>
+                </ul>
+                <div class="ms-4 p-2">
+                  <p>06/2021 - 05/2022</p>
+                  <p>- Tốt nghiệm chứng chỉ doanh nghiệp nhánh Fullstack.</p>
+                  <p>- GPA: 9/10</p>
+                </div>
+
+                <ul class="ms-3 pt-3">
+                  <li><b>Cử nhân - ĐH FPT</b></li>
+                </ul>
+                <div class="ms-4 p-2">
+                  <p>08/2016 - 07/2019</p>
+                  <p>- Chuyên ngành kỹ thuật phần mềm.</p>
+                  <p>- GPA: 3.2/4</p>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--/End col học vấn-->
+
+          <div
+            id="col-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>Hoạt động<i class="ic-toolbox float-end pe-4 fs-1"></i></h2>
+              </div>
+              <div class="skill">
+                <ul class="ms-3">
+                  <li><b>FPT Edu Hackathon 2019</b></li>
+                </ul>
+                <div class="ms-4 p-2">
+                  <p>03/2019 - 05/2019</p>
+                  <p>- Giải 3 bảng A</p>
+                  <p>- Đề tài: trang web về phân loại rác thải</p>
+                </div>
+
+                <ul class="ms-3 pt-3">
+                  <li><b>Câu lạc bộ Z</b></li>
+                </ul>
+                <div class="ms-4 p-2">
+                  <p>08/2016 - 08/2017</p>
+                  <p>- Trưởng ban chuyển môn.</p>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--End col hoạt động-->
+
+          <div
+            id="col-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>
+                  sở thích<i class="ic-telescope float-end pe-4 fs-1"></i>
+                </h2>
+              </div>
+              <div class="skill">
+                <div
+                  class="hobby-icon d-flex justify-content-around text-center me-5"
+                >
+                  <div
+                    class="rounded-circle border border-success p-3"
+                    style="width: 70px"
+                  >
+                    <i class="ic-megaphone"></i>
+                  </div>
+                  <div
+                    class="rounded-circle border border-success p-3"
+                    style="width: 70px"
+                  >
+                    <i class="ic-strategy"></i>
+                  </div>
+                  <div
+                    class="rounded-circle border border-success p-3"
+                    style="width: 70px"
+                  >
+                    <i class="ic-hotairballoon"></i>
+                  </div>
+                  <div
+                    class="rounded-circle border border-success p-3"
+                    style="width: 70px"
+                  >
+                    <i class="ic-basket"></i>
+                  </div>
+                </div>
+                <div class="d-flex justify-content-around me-5">
+                  <span>Âm nhạc</span>
+                  <span>Chơi game</span>
+                  <span>Du lịch</span>
+                  <span>Nấu ăn</span>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--end so thich-->
+          <div
+            id="col-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>Ngôn Ngữ<i class="ic-mic float-end fs-1 pe-4"></i></h2>
+              </div>
+              <div class="skill">
+                <div class="ps-4 ms-3">
+                  <div class="py-3">Tiếng nhật - IELTS 7.0</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                  <div class="py-3">Tiếng nhật - JLPT N4</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--end ngon ngu-->
+
+          <div
+            id="col-content"
+            onmouseover="handleOnMouseOver(this)"
+            onmouseout="handleOnMouseOut(this)"
+            class="parent"
+          >
+            <div class="border border-1 border-secondary pb-5 h-100">
+              <div class="m-3 p-4">
+                <h2>Kỹ năng<i class="ic-tools-2 fs-1 float-end pe-4"></i></h2>
+              </div>
+              <div class="skill">
+                <div class="ps-4 ms-3">
+                  <div class="py-3">HTML/CSS: Fundamemtal</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                  <div class="py-3">Javascript-Intermediate</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                  <div class="py-3">Node JS: Intermediate</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                  <div class="py-3">Bootstrap5 - Fundamental</div>
+                  <div class="d-flex">
+                    <span
+                      class="bg-primary py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                    <span
+                      class="bg-light py-1 m-1 rounded-0"
+                      style="width: 60px"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-content">
+                <button
+                  type="button"
+                  class="view-more btn btn-warning"
+                  onclick="handleViewToggle(this)"
+                >
+                  View more
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--/end ky nang-->
+        </div>
+      </div>
+      <!--/end row-->
+    </section>
+
+    <section id="certificate">
+      <div class="container">
+        <div class="row border-bottom">
+          <div class="fs-2 py-5">Chứng chỉ - Giải thưởng</div>
+          <div class="col-md-6 border-end py-5">
+            <div class="row cert-item">
+              <div class="cert-img col-12 col-lg-4">
+                <img
+                  src="./images/Cert_WEB.png"
+                  alt="CHỨNG CHỈ LẬP TRÌNH WEB "
+                />
+              </div>
+              <div class="cert-content col-12 col-lg-8">
+                <span class="fs-5 pb-3 d-flex"
+                  >CHỨNG CHỈ LẬP TRÌNH WEB-Funix</span
+                >
+                <span class="d-flex">- Chứng chỉ thuộc trình CCDN</span>
+                <span class="">- GPA: 8.6</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 py-5">
+            <div class="row cert-item">
+              <div class="cert-img col-12 col-lg-4">
+                <img
+                  src="./images/Cert_PRF.png"
+                  alt="CHỨNG CHỈ LẬP TRÌNH JAVASCRIPT"
+                />
+              </div>
+              <div class="cert-content col-12 col-lg-8">
+                <span class="fs-5 d-flex pb-3"
+                  >CHỨNG CHỈ LẬP TRÌNH WEB-Funix</span
+                >
+                <span class="d-flex">- Chứng chỉ thuộc trình CCDN</span>
+                <span class="">- GPA: 8.6</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6 py-5">
+            <div class="row cert-item">
+              <div class="cert-img col-12 col-lg-4">
+                <img
+                  src="./images/Cert_DBI.png"
+                  alt="CHỨNG CHỈ LẬP TRÌNH DATABASE"
+                />
+              </div>
+              <div class="cert-content col-12 col-lg-8">
+                <span class="d-flex fs-5 pb-3"
+                  >CHỨNG CHỈ THIẾT KẾ DATABASE-FUNIX</span
+                >
+                <span class="d-flex">- Chứng chỉ thuộc chương trình CCDN</span>
+                <span class="">- GPA: 8.0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--end certificate-->
+
+    <section id="project">
+      <div class="container">
+        <div class="fs-2 py-4">Dự án</div>
+        <div class="row">
+          <div class="col-md-4">
+            <img src="./images/project_1.png" alt="CV CÁ NHÂN" />
+            <div class="border">
+              <span class="d-flex border-bottom p-3">CV CÁ NHÂN</span>
+              <div class="border-bottom p-3">
+                <div class="d-flex gap-2 flex-column flex-md-row">
+                  <div class="year">
+                    <span class="bg-primary text-white rounded-pill px-3 py-1"
+                      >2021</span
+                    >
+                  </div>
+                  <div class="position d-flex flex-column flex-lg-row gap-2">
+                    <span><i class="icon-user-1"></i>FUNIX</span>
+                    <span><i class="icon-lamp"></i>Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="border-bottom p-3">
+                <span class="">Mô tả:</span>
+                <span class="">
+                  Trang Web CV cá nhân online. Gồm các thông tin cá nhân cũng
+                  như kỹ năng nghề nghiệp.</span
+                >
+              </div>
+              <div class="border-bottom p-3 mb-2">
+                <span class="">Nhiệm vụ:</span>
+                <span class=""
+                  >- Phát triển code - Review code - Tối ưu code - Xử lý
+                  lỗi</span
+                >
+              </div>
+              <div class="p-3 mb-5">
+                <span class="">Công nghệ:</span>
+                <span class="">- HTML, CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <img
+              src="./images/project_2.png"
+              alt="TRANG WEB QUẢN LÝ THÚ CƯNG"
+            />
+            <div class="border">
+              <span class="d-flex border-bottom p-3"
+                >TRANG WEB QUẢN LÝ THÚ CƯNG</span
+              >
+              <div class="border-bottom p-3">
+                <div class="d-flex gap-2 flex-column flex-md-row">
+                  <div class="year">
+                    <span class="bg-primary text-white rounded-pill px-3 py-1"
+                      >2021</span
+                    >
+                  </div>
+                  <div class="position d-flex flex-column flex-lg-row gap-2">
+                    <span><i class="icon-user-1"></i>FUNIX</span>
+                    <span><i class="icon-lamp"></i>Developer</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="border-bottom p-3">
+                <span class="">Mô tả:</span>
+                <span class="">
+                  Ứng dụng giứp quảng lý các thông tin của thú cưng như: Cân
+                  nặng, giống, tình trạng tiêm chủng, ... Bao gồm các chức năng
+                  thêm/ sửa / xóa</span
+                >
+              </div>
+              <div class="border-bottom p-3">
+                <span class="">Nhiệm vụ:</span>
+                <span class=""
+                  >- Phát triển code - Review code - Tối ưu code - Xử lý
+                  lỗi</span
+                >
+              </div>
+              <div class="p-3">
+                <span class="">Công nghệ:</span>
+                <span class="">- HTML, CSS, Javascrip</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <img src="./images/project_3.png" alt="TRANG WEB XEM TIN TỨC" />
+            <div class="border">
+              <span class="d-flex border-bottom p-3"
+                >TRANG WEB XEM TIN TỨC</span
+              >
+              <div class="border-bottom p-3">
+                <div class="d-flex gap-2 flex-column flex-md-row">
+                  <div class="year">
+                    <span class="bg-primary text-white rounded-pill px-3 py-1"
+                      >2021</span
+                    >
+                  </div>
+                  <div class="position d-flex flex-column flex-lg-row gap-2">
+                    <span><i class="icon-user-1"></i>FUNIX</span>
+                    <span><i class="icon-lamp"></i>Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="border-bottom p-3">
+                <span class="">Mô tả:</span>
+                <span class="">
+                  Ứng dụng giứp quảng lý các thông tin của thú cưng như: Cân
+                  nặng, giống, tình trạng tiêm chủng, ... Bao gồm các chức năng
+                  thêm/ sửa / xóa</span
+                >
+              </div>
+              <div class="border-bottom p-3">
+                <span class="">Nhiệm vụ:</span>
+                <span class=""
+                  >- Phát triển code - Review code - Tối ưu code - Xử lý
+                  lỗi</span
+                >
+              </div>
+              <div class="p-3">
+                <span class="">Công nghệ:</span>
+                <span class="">- HTML, CSS, Javascrip</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--end project-->
+    </section>
+
+    <section id="footer">
+      <div class="container py-3 py-md-4">
+        <ul
+          class="social-list list-unstyled d-flex flex-column flex-md-row justify-content-center align-items-center gap-2 m-0"
+        >
+          <li class="d-flex justify-content-center align-items-center">
+            <i class="icon-facebook-circled fs-2 text-primary"></i> Facebook
+          </li>
+          <li class="d-flex justify-content-center align-items-center">
+            <i class="icon-linkedin-circled fs-2 text-primary"></i> Linkedin
+          </li>
+          <li class="d-flex justify-content-center align-items-center">
+            <i class="icon-github-circled fs-2 text-primary"></i> Github
+          </li>
+        </ul>
+      </div>
+    </section>
+    <script src="./js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

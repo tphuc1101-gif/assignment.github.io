@@ -1,0 +1,79 @@
+* {
+  margin: 0px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  box-sizing: border-box;
+}
+
+.bg-grey {
+  background: #f7f7f7;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+/* Phần banner */
+
+.banner-text {
+  padding: 200px 0;
+  background-image: url("../images/banner.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#personal-info .position-relative {
+  display: none;
+}
+/* Phần navbar */
+
+#navbar .container a {
+  padding: 30px 10px;
+  border-left: 1px solid var(--bs-border-color);
+}
+
+#navbar a:nth-child(2) {
+  border-right: 1px solid var(--bs-border-color);
+}
+
+#navbar a:nth-child(5) {
+  border-right: 1px solid var(--bs-border-color);
+}
+
+.name {
+  width: 200px;
+}
+
+.avatar {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 50%;
+}
+
+.avatar img {
+  border: 10px solid white;
+}
+
+@media (min-width: 768px) {
+  .col-7-md {
+    flex: 0 0 auto;
+    width: calc(100% / 7) !important;
+  }
+}
+/* Css error email */
+#error-email {
+  color: red;
+  font-weight: 700;
+}
+.skill {
+  display: none;
+}
+#view-more,
+#less-more {
+  display: none;
+}
